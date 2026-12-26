@@ -1,4 +1,4 @@
-Inset contains work by other people. Thank you.
+Inset itself is under the MIT License, in LICENSE.txt beside this file. It contains work by other people, under their own licenses. Thank you.
 
 Electron and Chromium: see LICENSE.electron.txt and LICENSES.chromium.html beside the program.
 llama.cpp: see resources/llama/LICENSE.
@@ -14,15 +14,14 @@ uBlock filters, by Raymond Hill and contributors
 GNU General Public License, version 3. Source: https://github.com/uBlockOrigin/uAssets
 
 The exact versions are pinned in this list, with their checksums:
-https://raw.githubusercontent.com/ghostery/adblocker/6f0610bf5eec1f31c4975ce0e707cdf47023e5b5/packages/adblocker/assets/
-  easylist/easylist.txt
-  easylist/easyprivacy.txt
-  ublock-origin/badware.txt
-  ublock-origin/privacy.txt
-  ublock-origin/unbreak.txt
-  ublock-origin/quick-fixes.txt
-  ublock-origin/filters.txt
-  ublock-origin/resources.json
+https://raw.githubusercontent.com/uBlockOrigin/uAssets/9d4e70cddc029aae129b6e6262b0d5f628230773/thirdparties/easylist/easylist.txt
+https://raw.githubusercontent.com/uBlockOrigin/uAssets/9d4e70cddc029aae129b6e6262b0d5f628230773/thirdparties/easylist/easyprivacy.txt
+https://raw.githubusercontent.com/uBlockOrigin/uAssets/9d4e70cddc029aae129b6e6262b0d5f628230773/filters/badware.txt
+https://raw.githubusercontent.com/uBlockOrigin/uAssets/9d4e70cddc029aae129b6e6262b0d5f628230773/filters/privacy.txt
+https://raw.githubusercontent.com/uBlockOrigin/uAssets/9d4e70cddc029aae129b6e6262b0d5f628230773/filters/unbreak.txt
+https://raw.githubusercontent.com/uBlockOrigin/uAssets/9d4e70cddc029aae129b6e6262b0d5f628230773/filters/quick-fixes.txt
+https://raw.githubusercontent.com/uBlockOrigin/uAssets/9d4e70cddc029aae129b6e6262b0d5f628230773/filters/filters.txt
+https://raw.githubusercontent.com/ghostery/adblocker/6f0610bf5eec1f31c4975ce0e707cdf47023e5b5/packages/adblocker/assets/ublock-origin/resources.json
 
 Inset combines them, unchanged in meaning, into resources/app.asar/out/desktop/blocker.bin with @ghostery/adblocker, and leaves out rules that only hide parts of a page.
 
